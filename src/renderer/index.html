@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>桌面待办助手</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="titlebar">
+        <div class="drag-region">
+          <p class="eyebrow">DESKTOP TODO</p>
+          <h1>待办助手</h1>
+        </div>
+        <div class="window-actions">
+          <button class="icon-button" id="hideButton" type="button" title="隐藏">_</button>
+          <button class="icon-button danger" id="quitButton" type="button" title="退出">×</button>
+        </div>
+      </header>
+
+      <section class="todo-panel" aria-label="待办列表">
+        <ul class="todo-list" id="todoList"></ul>
+        <p class="empty-state" id="emptyState">今天还没有待办。</p>
+      </section>
+
+      <form class="composer" id="todoForm">
+        <input id="todoInput" type="text" autocomplete="off" maxlength="120" placeholder="写下一个待办">
+        <button type="submit">添加</button>
+      </form>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
